@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.first-section{
+    height: 450px;
+    width: 100%;
+    border: 1x solid red;
+    background-color: #FFECCC;
+}
+
+.img{
+   size: 90px;
+}
+.icon{
+    background-color: #FFA500;
+    padding: 20px;
+}
+.pb-4{
+    padding-bottom: 1.5rem;
+}
+.product_bnt{
+    width: 110px;
+    font-size: 0.6rem;
+}
+.order{
+    height: 50dvh;
+    width: 100%;
+    background-color: #A27D52;
+}
+
+.newsletter-section{
+    min-height: 70dvh;
+    width: 99%;
+}
